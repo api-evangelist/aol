@@ -5,7 +5,16 @@ artifacts:
   agentic-access/aol-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/aol-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/aol-authentication.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   collections/aol-oauth2-api.opencollection.json:
@@ -32,8 +41,14 @@ artifacts:
   conventions/aol-conventions.yml:
     method: unknown
     evidence: no authorship recorded
+  data-license/aol-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/aol-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/aol-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/aol-problem-types.yml:
     method: unknown
@@ -53,7 +68,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -122,6 +137,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/aol-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -171,6 +189,9 @@ artifacts:
   press/2026-05-25-05-bending-spoons-acquisition-of-aol-shows-the-value.md:
     method: unknown
     evidence: no authorship recorded
+  privacy/aol-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/aol-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -209,6 +230,9 @@ artifacts:
     evidence: declared in the artifact
   skills/aol-sign-in-with-aol.md:
     method: generated
+    evidence: declared in the artifact
+  terms/aol-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/aol-openid-configuration.json:
     method: unknown

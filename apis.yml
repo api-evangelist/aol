@@ -36,7 +36,7 @@ accessModel:
   - scopes
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/aol.png
 url: https://raw.githubusercontent.com/api-evangelist/aol/refs/heads/main/apis.yml
@@ -173,6 +173,16 @@ common:
     url: https://legal.aol.com/terms/index.html
   - type: PrivacyPolicy
     url: https://legal.aol.com/privacy/index.html
+  - type: UsageTerms
+    url: terms/aol-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/aol-privacy-policy.yml
+  - type: Eligibility
+    url: eligibility/aol-eligibility.yml
+  - type: AIPreferences
+    url: ai-preferences/aol-ai-preferences.yml
+  - type: DataLicense
+    url: data-license/aol-data-license.yml
 x-enrichment:
   date: '2026-09-02'
   status: enriched
