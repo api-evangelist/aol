@@ -1,3 +1,4 @@
+aid: aol
 name: AOL
 description: >-
   AOL is a consumer internet media and communications brand — AOL.com news, AOL
@@ -36,7 +37,7 @@ accessModel:
   - scopes
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/aol.png
 url: https://raw.githubusercontent.com/api-evangelist/aol/refs/heads/main/apis.yml
@@ -55,7 +56,8 @@ tags:
   - Consumer Internet
   - Fortune 1000
 apis:
-- name: Yahoo Developer Network (legacy documentation for the AOL identity stack)
+- aid: aol:yahoo-developer-network-legacy-documentation-for-the-aol-identity-stack
+  name: Yahoo Developer Network (legacy documentation for the AOL identity stack)
   description: >-
     AOL runs no developer portal of its own. App registration and the human documentation for the OAuth
     2.0 / OpenID Connect endpoints AOL serves at api.login.aol.com live on the Yahoo Developer Network,
